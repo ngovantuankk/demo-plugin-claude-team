@@ -1,0 +1,21 @@
+{
+  "name": "shopnet-skills",
+  "owner": {
+    "name": "ShopNET team"
+  },
+  "metadata": {
+    "description": "Skill Claude Code dùng chung cho team dev ShopNET"
+  },
+  "plugins": [
+    {
+      "name": "shopnet",
+      "source": "./",
+      "description": "Skill ShopNET dùng chung: tối ưu API danh sách/tìm kiếm chậm (shopnet-perf-search)",
+      "version": "0.1.0",
+      "strict": false,
+      "skills": [
+        "./skills/shopnet-perf-search"
+      ]
+    }
+  ]
+}

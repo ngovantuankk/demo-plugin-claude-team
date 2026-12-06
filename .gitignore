@@ -1,0 +1,11 @@
+bin/
+obj/
+*.user
+appsettings*.json
+!**/references/*.json
+.vs/
+
+# Riêng người bảo trì, không đưa lên repo public
+CLAUDE.md
+install.ps1
+docs/
